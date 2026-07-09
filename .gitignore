@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# Data (competition dataset — must be downloaded from Kaggle)
+/kaggle/
+*.csv
+*.parquet
+*.feather
+
+# Model artifacts
+*.h5
+*.keras
+*.joblib
+*.pkl
+
+# Environments
+.env
+.venv
+venv/
